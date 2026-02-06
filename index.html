@@ -1,215 +1,240 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2299">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오연수 | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --deep-green: #1f6f5c;
+      --light-green: #f2f7f5;
+      --bg: #fbfdfc;
+      --text: #1e1e1e;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Pretendard', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* =====================
+       STAR BACKGROUND
+    ====================== */
+    .stars {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(1px 1px at 20% 30%, rgba(31,111,92,0.5), transparent),
+        radial-gradient(1px 1px at 80% 40%, rgba(31,111,92,0.4), transparent),
+        radial-gradient(1px 1px at 50% 70%, rgba(31,111,92,0.45), transparent),
+        radial-gradient(1px 1px at 10% 80%, rgba(31,111,92,0.3), transparent),
+        radial-gradient(1px 1px at 90% 15%, rgba(31,111,92,0.35), transparent),
+        radial-gradient(1px 1px at 30% 60%, rgba(31,111,92,0.4), transparent),
+        radial-gradient(1px 1px at 70% 85%, rgba(31,111,92,0.3), transparent);
+      animation: floatStars 60s linear infinite;
+      transition: transform 0.2s ease-out;
+    }
+
+    @keyframes floatStars {
+      from {
+        background-position: 0 0;
+      }
+      to {
+        background-position: 1000px 600px;
+      }
+    }
+
+    /* =====================
+       LAYOUT
+    ====================== */
+    section {
+      padding: 90px 12vw;
+    }
+
+    h1, h2 {
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+
+    /* Intro */
+    .intro {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .subtitle {
+      color: var(--deep-green);
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+    }
+
+    .headline {
+      font-size: 2.4rem;
+      margin: 24px 0;
+    }
+
+    .tag-box {
+      background: linear-gradient(135deg, #e6f2ee, #f2f7f5);
+      display: inline-block;
+      padding: 16px 22px;
+      border-radius: 16px;
+      color: var(--deep-green);
+      font-weight: 500;
+      width: fit-content;
+    }
+
+    .scroll {
+      margin-top: 60px;
+      color: var(--deep-green);
+      opacity: 0.6;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .about-card {
+      background: var(--light-green);
+      padding: 28px;
+      border-radius: 18px;
+      border-left: 4px solid var(--deep-green);
+    }
+
+    /* Projects */
+    .project {
+      margin-bottom: 60px;
+    }
+
+    .question {
+      color: #555;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    /* Skills */
+    .skills li {
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 70px 8vw;
+      }
+
+      h1 {
+        font-size: 2.4rem;
+      }
+
+      .headline {
+        font-size: 1.8rem;
+      }
+    }
   </style>
 </head>
+
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="ko"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;오연수 | Portfolio&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600&amp;display=swap" rel="stylesheet"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>--deep-green: #1f6f5c;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>--light-green: #f2f7f5;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>--bg: #fbfdfc;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>--text: #1e1e1e;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Pretendard', sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.7;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>section {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>padding: 90px 12vw;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>h1, h2 {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-size: 3rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>h2 {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-size: 2.2rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 40px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* Intro */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.intro {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.intro .subtitle {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: var(--deep-green);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.2rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.04em;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.intro .headline {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-size: 2.4rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin: 24px 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.tag-box {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #e6f2ee, #f2f7f5);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>padding: 16px 22px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: var(--deep-green);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* About */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.about-grid {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));</p>
-<p class="p1"><span class="Apple-converted-space">      </span>gap: 28px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.about-card {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: var(--light-green);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 18px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>border-left: 4px solid var(--deep-green);</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* Projects */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.project {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 60px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.project h3 {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 8px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.question {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: #555;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.project ul {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>padding-left: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* Skills */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.skills li {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* Scroll */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.scroll {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 60px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: var(--deep-green);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.6;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>section {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding: 70px 8vw;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 2.4rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.intro .headline {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.8rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="intro"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;오연수&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="subtitle"&gt;Semiconductor &amp; System Engineer&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="headline"&gt;구조로 설명하고, 데이터로 증명합니다&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tag-box"&gt;TCAD · SPAD · IoT · Python&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="scroll"&gt;Scroll ↓&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;About&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="about-grid"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="about-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;b&gt;Interest&lt;/b&gt;&lt;br /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>반도체 소자의 물리적 원리가 실제 성능으로 이어지는 과정에 흥미를 느꼈습니다.</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="about-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;b&gt;Approach&lt;/b&gt;&lt;br /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>TCAD 시뮬레이션을 통해 구조 변화에 따른 전기장 분포와 특성을 분석했습니다.</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="about-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;b&gt;Expansion&lt;/b&gt;&lt;br /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>IoT 기반 캡스톤 프로젝트로 시스템 설계 경험을 확장했습니다.</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Projects&lt;/h2&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="project"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3&gt;SPAD 소자 TCAD 시뮬레이션&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="question"&gt;How can electric field distribution reduce DCR?&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;구조 변경을 통한 전기장 집중 완화&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;G_btbt 감소 경향 확인&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;물리적 메커니즘 기반 결과 해석&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="project"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3&gt;IoT 스마트 도어락 이상 감지 시스템&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="question"&gt;How can daily safety be improved with data and logic?&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;Arduino 기반 제어 로직 설계&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;출입 패턴 분석 및 이상 감지&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;알림 시스템 구현&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Skills&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul class="skills"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;b&gt;Simulation&lt;/b&gt;: Silvaco TCAD&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;b&gt;Embedded&lt;/b&gt;: Arduino, Sensor Control&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;b&gt;Programming&lt;/b&gt;: Python&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;b&gt;Semiconductor Basics&lt;/b&gt;: PN Junction, Breakdown, DCR&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+  <!-- STAR LAYER -->
+  <div class="stars"></div>
+
+  <section class="intro">
+    <h1>오연수</h1>
+    <div class="subtitle">Semiconductor & System Engineer</div>
+    <div class="headline">구조로 설명하고, 데이터로 증명합니다</div>
+    <div class="tag-box">TCAD · SPAD · IoT · Python</div>
+    <div class="scroll">Scroll ↓</div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <b>Interest</b><br />
+        반도체 소자의 물리적 원리가 실제 성능으로 이어지는 과정에 흥미를 느꼈습니다.
+      </div>
+      <div class="about-card">
+        <b>Approach</b><br />
+        TCAD 시뮬레이션을 통해 구조 변화에 따른 전기장 분포와 특성을 분석했습니다.
+      </div>
+      <div class="about-card">
+        <b>Expansion</b><br />
+        IoT 기반 캡스톤 프로젝트로 시스템 설계 경험을 확장했습니다.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>SPAD 소자 TCAD 시뮬레이션</h3>
+      <div class="question">How can electric field distribution reduce DCR?</div>
+      <ul>
+        <li>구조 변경을 통한 전기장 집중 완화</li>
+        <li>G_btbt 감소 경향 확인</li>
+        <li>물리적 메커니즘 기반 결과 해석</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>IoT 스마트 도어락 이상 감지 시스템</h3>
+      <div class="question">How can daily safety be improved with data and logic?</div>
+      <ul>
+        <li>Arduino 기반 제어 로직 설계</li>
+        <li>출입 패턴 분석 및 이상 감지</li>
+        <li>알림 시스템 구현</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li><b>Simulation</b>: Silvaco TCAD</li>
+      <li><b>Embedded</b>: Arduino, Sensor Control</li>
+      <li><b>Programming</b>: Python</li>
+      <li><b>Semiconductor Basics</b>: PN Junction, Breakdown, DCR</li>
+    </ul>
+  </section>
+
+  <!-- MOUSE PARALLAX -->
+  <script>
+    const stars = document.querySelector('.stars');
+
+    document.addEventListener('mousemove', (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 20;
+      const y = (e.clientY / window.innerHeight - 0.5) * 20;
+      stars.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  </script>
+
 </body>
 </html>
